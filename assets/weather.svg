@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 120" width="510" height="120">
+<title>WEATHER INSIGHTS — Rain forecasts</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0b2031"/><stop offset="1" stop-color="#123c48"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#a3fced" opacity=".19"/></pattern></defs>
+<rect width="100%" height="100%" rx="14" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="14" fill="url(#dots)"/>
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="16" fill="#76f1ca" font-weight="700" letter-spacing="1.8">06   /   WEATHER INSIGHTS</text>
+<text x="24" y="87" font-family="Arial, sans-serif" font-size="30" fill="#f3fafc" font-weight="700" letter-spacing="-0.7">Rain forecasts</text>
+<circle cx="422.0" cy="48.0" r="27" fill="#ffbe72"/><path d="M366 85C340 85 339 55 360 52C362 22 408 19 414 55C445 51 445 85 424 85Z" stroke="#f3fafc" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M369 94l-5 9" stroke="#76f1ca" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M389 94l-5 9" stroke="#76f1ca" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M409 94l-5 9" stroke="#76f1ca" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

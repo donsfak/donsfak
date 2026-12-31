@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 120" width="510" height="120">
+<title>FACEGUARD — Face recognition</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0b2031"/><stop offset="1" stop-color="#123c48"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#a3fced" opacity=".19"/></pattern></defs>
+<rect width="100%" height="100%" rx="14" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="14" fill="url(#dots)"/>
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="16" fill="#76f1ca" font-weight="700" letter-spacing="1.8">02   /   FACEGUARD</text>
+<text x="24" y="87" font-family="Arial, sans-serif" font-size="30" fill="#f3fafc" font-weight="700" letter-spacing="-0.7">Face recognition</text>
+<path d="M364 40V20H384 M445 40V20H425 M364 80V100H384 M445 80V100H425" stroke="#ffbe72" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M378 42L392 30L416 30L431 42L425 77L405 92L384 77Z M378 42L404 62L431 42 M392 30L404 62L416 30 M384 77L404 62L425 77 M384 77H425" stroke="#70acaa" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="389.0" cy="50.0" r="3.5" fill="#76f1ca"/><circle cx="420.0" cy="50.0" r="3.5" fill="#76f1ca"/><circle cx="404.0" cy="62.0" r="3.5" fill="#76f1ca"/><circle cx="395.0" cy="76.0" r="3.5" fill="#76f1ca"/><circle cx="414.0" cy="76.0" r="3.5" fill="#76f1ca"/>
+</svg>
